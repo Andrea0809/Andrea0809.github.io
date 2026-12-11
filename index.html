@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Funny, surprising and creative AI-made short videos. Watch, laugh and share.">
+<title>ViralAI Hub — Watch • Laugh • Share</title>
+<style>
+:root{--bg:#08090f;--panel:#141522;--muted:#aeb0c3;--purple:#a100ff;--pink:#e100ff;--line:#292a3a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% 0%,#241044 0,transparent 35%),var(--bg);color:#fff;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1200px;margin:auto;padding:0 22px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#090911ed;backdrop-filter:blur(12px);z-index:5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:25px;font-weight:900;letter-spacing:-1px}.brand span{color:#c000ff}.tag{color:var(--muted);font-size:12px;margin-top:-5px}
+nav{display:flex;gap:22px;color:#ddd;font-weight:650}.hero{display:grid;grid-template-columns:1.5fr .8fr;gap:22px;padding:30px 0}
+.hero-main{min-height:300px;border-radius:24px;padding:34px;background:linear-gradient(110deg,#100d21,#37105a 60%,#08090f);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.eyebrow{color:#dc8bff;font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.02;letter-spacing:-2px;margin:12px 0}.hero p{color:#e0dce9;max-width:560px}
+.btn{display:inline-block;background:linear-gradient(90deg,#7900ff,#d000e8);padding:12px 20px;border-radius:999px;font-weight:800;margin-top:12px;border:0;color:white;cursor:pointer}
+.side{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;justify-content:center}.side h2{margin:0 0 8px}.side p{color:var(--muted);margin:0}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0}.section-head h2{margin:0;font-size:26px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filter{border:1px solid var(--line);background:#151522;color:#ddd;border-radius:999px;padding:8px 13px;cursor:pointer}.filter.active{background:#7000c9;border-color:#a100ff;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}.thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#2b1450,#111827);display:flex;align-items:center;justify-content:center;font-size:46px;position:relative}.play{position:absolute;background:#090911bb;border:1px solid #ffffff55;border-radius:50%;width:48px;height:48px;display:grid;place-items:center;font-size:19px}.duration{position:absolute;right:10px;bottom:9px;background:#000b;padding:3px 7px;border-radius:6px;font-size:12px}
+.card-body{padding:14px}.card h3{margin:0 0 6px;font-size:17px}.meta{font-size:13px;color:var(--muted)}.note{color:var(--muted);font-size:13px;margin:22px 0}
+footer{border-top:1px solid var(--line);margin-top:42px;padding:26px 0;color:var(--muted);font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:12px;font-size:14px}}
+@media(max-width:540px){.nav{height:auto;padding:15px 0;align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.hero-main{padding:25px;min-height:260px}nav{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div><div class="brand">▶ ViralAI <span>Hub</span></div><div class="tag">WATCH • LAUGH • SHARE</div></div>
+  <nav><a href="#videos">Videos</a><a href="#about">About</a><a href="mailto:hello@yourdomain.com">Contact</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+  <div class="hero-main"><div class="eyebrow">Fresh AI-made entertainment</div><h1>The internet's<br><span style="color:#d04cff">wildest</span> little videos.</h1>
+  <p>Funny animals, unexpected moments and imaginative short videos. New creations, clearly labelled as AI-generated when applicable.</p>
+  <a class="btn" href="#videos">▶ Explore videos</a></div>
+  <aside class="side"><div class="eyebrow">Creator's corner</div><h2>Got a viral idea?</h2><p>We feature original short-form creations. Send your video or collaboration idea.</p><a class="btn" href="mailto:hello@yourdomain.com">Contact us</a></aside>
+</section>
+<section id="videos">
+  <div class="section-head"><h2>Trending videos</h2><span class="meta">Demo layout — add your own clips</span></div>
+  <div class="filters">
+    <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="animals">Funny animals</button><button class="filter" data-filter="fantasy">Fantasy</button><button class="filter" data-filter="comedy">Comedy</button>
+  </div>
+  <div class="grid" id="videoGrid">
+    <article class="card" data-category="animals"><a href="#" class="video-link" aria-label="Add your video link"><div class="thumb">🐶<span class="play">▶</span><span class="duration">0:25</span></div></a><div class="card-body"><h3>Dog's unexpected adventure</h3><div class="meta">Funny animals · Add video link</div></div></article>
+    <article class="card" data-category="animals"><a href="#" class="video-link"><div class="thumb">🐱<span class="play">▶</span><span class="duration">0:18</span></div></a><div class="card-body"><h3>The dancing cat</h3><div class="meta">Funny animals · Add video link</div></div></article>
+    <article class="card" data-category="fantasy"><a href="#" class="video-link"><div class="thumb">🚀<span class="play">▶</span><span class="duration">0:32</span></div></a><div class="card-body"><h3>A journey beyond the stars</h3><div class="meta">Fantasy · Add video link</div></div></article>
+    <article class="card" data-category="comedy"><a href="#" class="video-link"><div class="thumb">😂<span class="play">▶</span><span class="duration">0:21</span></div></a><div class="card-body"><h3>When the robot tries to cook</h3><div class="meta">Comedy · Add video link</div></div></article>
+    <article class="card" data-category="fantasy"><a href="#" class="video-link"><div class="thumb">🦄<span class="play">▶</span><span class="duration">0:29</span></div></a><div class="card-body"><h3>Magical world in 30 seconds</h3><div class="meta">Fantasy · Add video link</div></div></article>
+    <article class="card" data-category="animals"><a href="#" class="video-link"><div class="thumb">🐼<span class="play">▶</span><span class="duration">0:27</span></div></a><div class="card-body"><h3>Panda's tiny skateboard</h3><div class="meta">Funny animals · Add video link</div></div></article>
+  </div>
+  <p class="note">These are sample cards, not real videos or view counts. Replace each placeholder with a video you own or have permission to share. For YouTube, replace the # in each video link with the video's URL.</p>
+</section>
+<section id="about" class="side"><h2>About ViralAI Hub</h2><p>ViralAI Hub is an independent entertainment concept featuring original short videos and creative experiments. AI-generated or altered media should be labelled honestly. We do not claim ownership of third-party clips.</p></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 ViralAI Hub · Replace with your details</span><span>Privacy · Terms · Contact: hello@yourdomain.com</span></div></footer>
+<script>
+document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');
+ const chosen=button.dataset.filter;
+ document.querySelectorAll('#videoGrid .card').forEach(card=>card.hidden=chosen!=='all'&&card.dataset.category!==chosen);
+}));
+</script>
+</body></html>
